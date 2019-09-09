@@ -1,3 +1,3 @@
 ### Start_Finance Project   
   
-Use the initial Start_Finance application project code for further development. The project needs 
+Use the initial Start_Finance application project code for further development. The new development that is going to be added into the application are extra functions to maintain the Personal Information, Contact Details, Appointments & Shopping List. The core functions of each function are to be able to create a new records, update the existing records, and delete the existing records. 

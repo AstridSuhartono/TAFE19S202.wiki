@@ -1,4 +1,5 @@
 Welcome to the TAFE19S202 wiki!
 
-The TAFE19S202 is a repository set up by our team to develop the existing open source project of ITWorks by adding a fork to the project which is called Start_Finance application.  
+The TAFE19S202 is a repository set up by our team to develop the existing open source project of ITWorks by adding a fork to the project which is called Start_Finance application.   
+   
 The  TAFE19S202 was originated by Astrid Suhartono. Subsequently, Bertha Mkandala, Hyejin Lee, and Pisuth Chainarong was invited as a collaborator so that multiple users are able to develop the codes at the same time

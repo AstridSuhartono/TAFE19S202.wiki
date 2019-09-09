@@ -1,3 +1,4 @@
 Welcome to the TAFE19S202 wiki!
 
-The TAFE19S202 is a repository set up by our team to develop the existing open source project of ITWorks by adding a fork to the project which is called Start_Finance application. The new development that is going to be added into the application are extra functions to maintain the Personal Information, Contact Details, Appointments & Shopping List. The core functions of each function are to be able to create a new records, update the existing records, and delete the existing records.
+The TAFE19S202 is a repository set up by our team to develop the existing open source project of ITWorks by adding a fork to the project which is called Start_Finance application.  
+The  TAFE19S202 was originated by Astrid Suhartono. Subsequently, Bertha Mkandala, Hyejin Lee, and Pisuth Chainarong was invited as a collaborator so that multiple users are able to develop the codes at the same time
